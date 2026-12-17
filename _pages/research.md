@@ -23,19 +23,27 @@ $$
 X(t) = W Y(t),
 $$
 
-where \(X(t)\) denotes the observed mixtures, \(Y(t)\) the latent self-similar sources, and \(W\) the unknown mixing matrix. At the wavelet scale \(2^j\), the covariance structure of the observations can be modeled through
+where $$X(t)$$ denotes the observed mixtures, $$Y(t)$$ the latent self-similar sources, and $$W$$ the unknown mixing matrix. At the wavelet scale $$2^j$$, the covariance structure of the observations can be modeled through
 
 $$
 \mathrm{Cov}(d_X(j, k)) = W \, \mathrm{Cov}(d_Y(j, k)) \, W^\top,
 $$
 
-where \(d_X(j,k)\) and \(d_Y(j,k)\) denote wavelet coefficients at scale \(2^j\) and location \(k\).
+where $$d_X(j,k)$$ and $$d_Y(j,k)$$ denote wavelet coefficients at scale $$2^j$$ and location $$k$$.
 
 Our work develops wavelet- and covariance-based source separation methodologies that exploit the multiscale statistical structure of these processes. The objective is to jointly estimate the mixing matrix, the scaling parameters, and the covariance structure of the latent Gaussian sources.
 
 This research provides a framework for blind source separation when classical assumptions such as statistical independence are not necessarily appropriate, by instead exploiting second-order statistics and multiscale scaling structures.
 
 A first article resulting from this work, ["Wavelet-based Demixing for Multivariate Fractional Brownian Motion"](https://kinan3bb3s.github.io/files/Eusipco26_OfBm_Demix.pdf){:target="_blank"}, appears in the proceedings of the 34th European Signal Processing Conference (EUSIPCO 2026).
+
+## Multifractal Analysis on Irregular Supports
+
+With [Stéphane Roux](https://perso.ens-lyon.fr/stephane.roux/){:target="_blank"}, Janka Lengyel, and Nicolas B. Garnier, I study the multifractal analysis of fields that are observed only on an irregular support, such as spatial data with gaps or geographic rasters covering part of a domain.
+
+In this situation, the estimated scaling exponents can reflect the geometry of the support as much as the fluctuations of the field. Filling the unobserved locations with zeros mixes the two. We compare volume normalization, which divides a local sum by the size of the neighborhood, with population normalization, which divides it by the number of available observations, and show that population normalization recovers the scaling exponents of the field for both positive and signed fields.
+
+This work is available as a preprint: ["Separating Field Scaling from Support Geometry in Multifractal Analysis"]({{ '/publication/2026-12-16-separating-field-scaling-from-support-geometry-in-multifractal-analysis' | relative_url }}) ([arXiv:2612.26181](https://arxiv.org/abs/2612.26181){:target="_blank"}).
 
 ## Ph.D. Research: Joint Demosaicing and Unmixing of Multispectral Images
 

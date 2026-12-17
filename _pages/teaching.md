@@ -13,7 +13,13 @@ author_profile: true
 | :--- | :--- | :--- | :--- |
 | Machine Learning (UE) | M2 Physics | 2026–2027 | 1 |
 
-Jointly responsible for the course with [Giuseppe Petrillo](https://scholar.google.com/citations?user=PMH0LM4AAAAJ&hl=it){:target="_blank"} and [Pierre Borgnat](https://perso.ens-lyon.fr/pierre.borgnat/){:target="_blank"}.
+Jointly responsible for the course with [Pierre Borgnat](https://perso.ens-lyon.fr/pierre.borgnat/){:target="_blank"}.
+
+Lecture slides for my part of the course, on deep generative models:
+
+- Lecture 1: Introduction to Deep Generative Models. [Slides]({{ '/files/ml-course/DGM_Lecture_1_Introduction.pdf' | relative_url }}){:target="_blank"}
+- Lecture 2: Autoencoders and Variational Autoencoders. [Slides]({{ '/files/ml-course/DGM_Lecture_2_AE_VAE.pdf' | relative_url }}){:target="_blank"}
+- Lecture 3: Generative Adversarial Networks. [Slides]({{ '/files/ml-course/DGM_Lecture_3_GANs.pdf' | relative_url }}){:target="_blank"}
 
 ## EILCO — France
 

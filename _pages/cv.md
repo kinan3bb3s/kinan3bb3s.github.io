@@ -37,20 +37,20 @@ redirect_from:
   *Ph.D. defense on September 3, 2024.*
 
 - **March 1, 2017 - June 16, 2020** - **Research Master's Degree in Informatics Engineering / Computer Networks and Systems**  
-  [Tishreen University](https://tishreen.edu.sy/){:target="_blank"}, Latakia, Syria
+  [Latakia University](https://latakia-univ.edu.sy/fr){:target="_blank"} (formerly Tishreen University), Latakia, Syria
 
 - **September 1, 2010 - August 1, 2015** - **Bachelor's Degree in Informatics Engineering / Systems and Networks**  
-  [Tishreen University](https://tishreen.edu.sy/){:target="_blank"}, Latakia, Syria
+  [Latakia University](https://latakia-univ.edu.sy/fr){:target="_blank"} (formerly Tishreen University), Latakia, Syria
 
 ## Professional Experience After the Ph.D.
 
 - **Since January 15, 2026** - **Postdoctoral Researcher**  
   [CNRS](https://www.cnrs.fr/){:target="_blank"}, [Physics Laboratory, ENS Lyon](https://www.ens-lyon.fr/PHYSIQUE/){:target="_blank"}, Lyon, France  
-  Research conducted in collaboration with [Patrice Abry](https://perso.ens-lyon.fr/patrice.abry/){:target="_blank"} and [Stephane Roux](https://perso.ens-lyon.fr/stephane.roux/){:target="_blank"}, focusing on multifractal analysis and multiresolution statistical analysis applied to spatial data (geographic rasters), as well as texture analysis and generative models for imaging.
+  Research conducted in collaboration with [Patrice Abry](https://perso.ens-lyon.fr/patrice.abry/){:target="_blank"} and [Stéphane Roux](https://perso.ens-lyon.fr/stephane.roux/){:target="_blank"}, focusing on multifractal analysis and multiresolution statistical analysis applied to spatial data (geographic rasters), as well as texture analysis and generative models for imaging.
 
 - **July 15, 2024 - January 14, 2026** - **Research Engineer**  
   [Physics Laboratory, ENS Lyon](https://www.ens-lyon.fr/PHYSIQUE/){:target="_blank"}, Lyon, France  
-  In collaboration with [Pulsalys](https://www.pulsalys.fr/){:target="_blank"} and [XMBauble](https://xmbauble.com/){:target="_blank"}. Research conducted with [Patrice Abry](https://perso.ens-lyon.fr/patrice.abry/){:target="_blank"} and [Stephane Roux](https://perso.ens-lyon.fr/stephane.roux/){:target="_blank"}, focusing on statistical learning, texture analysis, and generative models for image analysis.
+  In collaboration with [Pulsalys](https://www.pulsalys.fr/){:target="_blank"} and [XMBauble](https://xmbauble.com/){:target="_blank"}. Research conducted with [Patrice Abry](https://perso.ens-lyon.fr/patrice.abry/){:target="_blank"} and [Stéphane Roux](https://perso.ens-lyon.fr/stephane.roux/){:target="_blank"}, focusing on statistical learning, texture analysis, and generative models for image analysis.
 
 ## Professional Experience Before the Ph.D.
 

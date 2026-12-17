@@ -29,11 +29,14 @@ Before my Ph.D., I had six years of experience in software development and busin
 
 
 ## News
+### December 16, 2026
+- Our preprint [**"Separating Field Scaling from Support Geometry in Multifractal Analysis"**]({{ '/publication/2026-12-16-separating-field-scaling-from-support-geometry-in-multifractal-analysis' | relative_url }}), with Stéphane G. Roux, Janka Lengyel, and Nicolas B. Garnier, is available on arXiv. [arXiv:2612.26181](https://arxiv.org/abs/2612.26181){:target="_blank"}
+
 ### November 2, 2026
-- I will present our work [**"Wavelet-based Demixing for Multivariate Fractional Brownian Motion"**]({{ '/publication/2026-09-01-wavelet-based-demixing-for-multivariate-fractional-brownian-motion' | relative_url }}) at the GdR IASIS scientific day *Geometry and time-series processing*, held at ENS Paris-Saclay in Gif-sur-Yvette. [Event information](https://gdr-iasis.cnrs.fr/reunions-scientifiques/reunions-a-venir/){:target="_blank"}
+- Presented our work [**"Wavelet-based Demixing for Multivariate Fractional Brownian Motion"**]({{ '/publication/2026-09-01-wavelet-based-demixing-for-multivariate-fractional-brownian-motion' | relative_url }}) at the GdR IASIS scientific day *Geometry and time-series processing*, held at ENS Paris-Saclay in Gif-sur-Yvette. [Event information](https://gdr-iasis.cnrs.fr/reunions-scientifiques/reunions-a-venir/){:target="_blank"}
 
 ### October 27, 2026
-- On Tuesday, October 27, I will present our work [**"Wavelet-based Demixing for Multivariate Fractional Brownian Motion"**]({{ '/publication/2026-09-01-wavelet-based-demixing-for-multivariate-fractional-brownian-motion' | relative_url }}) at the ANAIS network meeting in Bordeaux. [ANAIS network](https://anais.math.cnrs.fr/thematiques-du-reseau/){:target="_blank"}
+- Presented our work [**"Wavelet-based Demixing for Multivariate Fractional Brownian Motion"**]({{ '/publication/2026-09-01-wavelet-based-demixing-for-multivariate-fractional-brownian-motion' | relative_url }}) at the ANAIS network meeting in Bordeaux. [ANAIS network](https://anais.math.cnrs.fr/thematiques-du-reseau/){:target="_blank"}
 
 ### June 8, 2026
 - Jhonatan Ancco Cerda presented our latest work on **GAN-based generation and super-resolution of multivariate multifractal textures** at *IA pour les sciences exactes et expérimentales : des architectures à la mise en pratique*, Université Claude Bernard Lyon 1. [Slides](https://kinan3bb3s.github.io/files/GAN_Based_Generation_and_Super_Resolution_of_Multivariate_Multifractal_Textures.pdf){:target="_blank"}
@@ -66,7 +69,7 @@ Before my Ph.D., I had six years of experience in software development and busin
 - My article **"Fabry-Perot Spectral Deconvolution with Entropy-weighted Penalization"** accepted in *IEEE Sensors Letters*. [Link](https://ieeexplore.ieee.org/document/10631300?source=authoralert){:target="_blank"}
 
 ### July 15, 2024
-- Started a postdoc at ENS Lyon in collaboration with Pulsalys and XMBauble companies. 
+- Started a research engineer position at ENS Lyon in collaboration with Pulsalys and XMBauble companies. 
 
 ### May 3, 2024
 - Two journal articles accepted in *IEEE Transactions on Computational Imaging* (TCI):
@@ -80,7 +83,7 @@ Before my Ph.D., I had six years of experience in software development and busin
 - Presented our article **"Joint Unmixing And Demosaicing Methods For Snapshot Spectral Images"** at the IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP) in Rhodes, Greece. [Link](https://ieeexplore.ieee.org/document/10096740){:target="_blank"}
 
 ### September 2022
-- Received the Outstanding Paper Award at the IEEE WHISPERS conference in Rome, Italy. [Photos](https://www.linkedin.com/posts/kinan-abbas-ph-d-8b6949193_lisic-ieeeabrwhispers-ulco-activity-6975740035841056769-7cTx?utm_source=share&utm_medium=member_desktop){:target="_blank"}, [Article](https://ieeexplore.ieee.org/document/9955128){:target="_blank"}
+- Received the Best Paper Award at the IEEE WHISPERS conference in Rome, Italy. [Photos](https://www.linkedin.com/posts/kinan-abbas-ph-d-8b6949193_lisic-ieeeabrwhispers-ulco-activity-6975740035841056769-7cTx?utm_source=share&utm_medium=member_desktop){:target="_blank"}, [Article](https://ieeexplore.ieee.org/document/9955128){:target="_blank"}
 
 
 ## Contact
