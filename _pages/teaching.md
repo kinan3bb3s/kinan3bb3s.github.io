@@ -17,9 +17,11 @@ Jointly responsible for the course with [Pierre Borgnat](https://perso.ens-lyon.
 
 Lecture slides for my part of the course, on deep generative models:
 
-- Lecture 1: Introduction to Deep Generative Models. [Slides]({{ '/files/ml-course/DGM_Lecture_1_Introduction.pdf' | relative_url }}){:target="_blank"}
-- Lecture 2: Autoencoders and Variational Autoencoders. [Slides]({{ '/files/ml-course/DGM_Lecture_2_AE_VAE.pdf' | relative_url }}){:target="_blank"}
-- Lecture 3: Generative Adversarial Networks. [Slides]({{ '/files/ml-course/DGM_Lecture_3_GANs.pdf' | relative_url }}){:target="_blank"}
+- **Lecture 1**
+  - Introduction to Deep Generative Models. [Slides]({{ '/files/ml-course/DGM_Lecture_1_Introduction.pdf' | relative_url }}){:target="_blank"}
+  - Autoencoders and Variational Autoencoders. [Slides]({{ '/files/ml-course/DGM_Lecture_1_AE_VAE.pdf' | relative_url }}){:target="_blank"}, [Code (Jupyter notebook)]({{ '/files/ml-course/DGM_Lecture_1_AE_VAE_demo.ipynb' | relative_url }}){:download=""}
+- **Lecture 2**: Generative Adversarial Networks. [Slides]({{ '/files/ml-course/DGM_Lecture_2_GANs.pdf' | relative_url }}){:target="_blank"}
+- **Lecture 3**: Diffusion Models and Latent Diffusion. [Slides]({{ '/files/ml-course/DGM_Lecture_3_Diffusion.pdf' | relative_url }}){:target="_blank"}
 
 ## EILCO — France
 
