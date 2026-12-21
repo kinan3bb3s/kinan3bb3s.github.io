@@ -107,7 +107,7 @@ These positions were part-time remote jobs carried out alongside my studies. The
 
 ## Teaching
 
-- **2026-2027** - **Machine Learning**, M2 Physics, ENS Lyon. Jointly responsible for the course with Pierre Borgnat; lectures on deep generative models.
+- **2026-2027** - **Machine Learning**, M2 Sciences de la Matière (Systèmes complexes), ENS Lyon. Jointly responsible for the course with Pierre Borgnat; lectures on deep generative models.
 - **2022-2024** - **EILCO** (École d'Ingénieurs du Littoral Côte d'Opale): research presentation, computer science, PIC and bibliography projects.
 - **2022-2024** - **IUT ULCO**: Computer Science, Algorithms and Arduino.
 - **2018-2021** - **Latakia University**: Digital Communications, Information Theory, Computer Architecture.

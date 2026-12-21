@@ -12,7 +12,7 @@ author_profile: true
 
 | Course | Level | Academic year | Semester |
 | :--- | :--- | :--- | :--- |
-| Machine Learning (UE) | M2 Physics | 2026–2027 | 1 |
+| Machine Learning (UE) | M2 Sciences de la Matière, Systèmes complexes | 2026–2027 | 1 |
 
 Jointly responsible for the course with [Pierre Borgnat](https://perso.ens-lyon.fr/pierre.borgnat/){:target="_blank"}.
 
