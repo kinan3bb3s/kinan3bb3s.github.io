@@ -134,11 +134,3 @@ The objective was to compare a newly acquired texture image with a reference to 
 I designed a Siamese neural network to compare texture representations with limited reference data. The approach combined hyperbolic wavelet representations and multiscale texture descriptors with few-shot learning.
 
 I also contributed to an in-situ acquisition prototype combining optical, mechanical, and software components for capturing and comparing textures on products.
-
-## Master's Research: Fog Computing Scheduling and Placement
-
-My Master's degree in Computer Engineering, specializing in Networks and Computer Systems, was completed at Latakia University (formerly Tishreen University) in Syria. The program consisted of one year of advanced coursework followed by two years of research.
-
-My research focused on resource placement and scheduling for real-time IoT applications in fog-computing environments. Different placement policies were evaluated through simulations of smart-city scenarios, with particular attention to service latency and cloud-resource utilization.
-
-The study compared eight placement strategies and showed that HAFA and iFogStor-G provided favorable performance in terms of service time and reduced cloud-processor usage.
