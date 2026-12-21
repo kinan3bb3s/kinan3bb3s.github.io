@@ -2,6 +2,7 @@
 layout: single
 title: "Teaching"
 permalink: /teaching/
+description: "Courses taught by Kinan Abbas at ENS Lyon, EILCO, IUT ULCO and Latakia University, with lecture slides on deep generative models."
 author_profile: true
 ---
 

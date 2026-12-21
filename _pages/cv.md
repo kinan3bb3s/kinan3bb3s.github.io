@@ -2,6 +2,7 @@
 layout: archive
 title: "Curriculum Vitae"
 permalink: /cv/
+description: "Curriculum vitae of Kinan Abbas, postdoctoral researcher at ENS Lyon (CNRS)."
 author_profile: true
 redirect_from:
   - /resume

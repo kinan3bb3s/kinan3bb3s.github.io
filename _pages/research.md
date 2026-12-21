@@ -2,6 +2,7 @@
 layout: archive
 title: "Research"
 permalink: /research/
+description: "Research of Kinan Abbas: source separation, multivariate self-similar processes, multifractal analysis, snapshot multispectral imaging, and generative models for textures."
 author_profile: true
 ---
 

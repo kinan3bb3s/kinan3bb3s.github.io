@@ -53,6 +53,9 @@
         {% if post.slidesurl %}
           , <a href="{{ base_path }}/files/{{ post.slidesurl }}" target="_blank" >Slides</a>
         {% endif %}
+        {% if post.posterurl %}
+          , <a href="{{ base_path }}/files/{{ post.posterurl }}" target="_blank" >Poster</a>
+        {% endif %}
       </p>
     {% endif %}
     </li>

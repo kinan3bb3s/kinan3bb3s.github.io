@@ -2,6 +2,7 @@
 layout: single
 title: "Talks"
 permalink: /talks/
+description: "Seminars, workshop talks and conference presentations by Kinan Abbas."
 author_profile: true
 ---
 

@@ -2,6 +2,7 @@
 layout: single
 title: "Advising"
 permalink: /advising/
+description: "Students and projects supervised by Kinan Abbas."
 author_profile: true
 ---
 
@@ -12,7 +13,7 @@ author_profile: true
   Co-supervised with [Patrice Abry](https://perso.ens-lyon.fr/patrice.abry/){:target="_blank"} and [Stéphane Roux](https://perso.ens-lyon.fr/stephane.roux/){:target="_blank"}.<br>
   We submitted our article, ["Large-size multivariate scale-free texture generation from small-size learning sets with self-attention Wasserstein-GAN"]({{ '/files/ICASSP_2027.pdf' | relative_url }}){:target="_blank"}, to **ICASSP 2027**.
 
-- **A. El Hyani** ([ENSET](https://enset-media.ac.ma/){:target="_blank"}, Mohammedia, Morocco, defended in June 2024)  
+- **A. El Hyani** (ENSET, Mohammedia, Morocco, defended in June 2024)  
   *Accelerating Joint Demosaicing and Unmixing Approaches for Multispectral "Snapshot" Images.*  
   Co-supervised with [Matthieu Puigt](https://www-lisic.univ-littoral.fr/~puigt/){:target="_blank"}, G. Caron, and [Gilles Roussel](https://scholar.google.com/citations?user=gtdZ87MAAAAJ&hl=fr){:target="_blank"}.
 

@@ -1,6 +1,7 @@
 ---
 layout: archive
-title: ""
+title: "Publications"
+description: "Journal articles, preprints and conference papers by Kinan Abbas on source separation, multispectral imaging, multifractal analysis and generative models."
 permalink: /publications/
 author_profile: true
 ---
