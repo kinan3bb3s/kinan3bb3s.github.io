@@ -25,9 +25,23 @@ redirect_from:
   .cv-page strong {
     color: var(--cv-teal);
   }
+
+  .cv-page h3 {
+    color: var(--cv-blue);
+    margin-top: 1.2em;
+  }
+
+  .cv-page .cv-pubs li {
+    font-size: 0.9em;
+    margin-bottom: 0.5em;
+  }
 </style>
 
 <div class="cv-page" markdown="1">
+
+## Research Interests
+
+Statistical signal and image processing, blind source separation, inverse problems, multifractal and multiscale analysis, multispectral imaging, and generative models (diffusion models, GANs) for textures and complex signals.
 
 ## Education
 
@@ -60,5 +74,61 @@ These positions were part-time remote jobs carried out alongside my studies. The
 - **June 25, 2016 - July 17, 2019** - **Software Developer**  
   Remote at **Maidscc**, Dubai, United Arab Emirates  
   ERP development with [Java Spring Boot](https://spring.io/projects/spring-boot){:target="_blank"}, [Salesforce](https://www.salesforce.com/){:target="_blank"} integration, and IT management.
+
+## Awards
+
+- **2022** - **Best Paper Award**, IEEE Workshop on Hyperspectral Imaging and Signal Processing: Evolution in Remote Sensing (WHISPERS 2022), Rome, Italy, for ["Filtering-Based Endmember Identification Method For Snapshot Spectral Images"](https://ieeexplore.ieee.org/document/9955128){:target="_blank"}.
+
+## Publications
+
+### Journal Articles and Preprints
+
+<ul class="cv-pubs">{% for post in site.publications reversed %}{% if post.category == "Journal Articles" %}
+  <li>{{ post.citation }}{% if post.paperurl %} <a href="{{ post.paperurl }}" target="_blank">[link]</a>{% endif %}</li>{% endif %}{% endfor %}
+</ul>
+
+### International Conferences with Proceedings
+
+<ul class="cv-pubs">{% for post in site.publications reversed %}{% if post.category == "International Conferences with Proceedings" %}
+  <li>{{ post.citation }}{% if post.award %} <span style="color: red; font-weight: bold;">{{ post.award }}.</span>{% endif %}{% if post.paperurl %} <a href="{{ post.paperurl }}" target="_blank">[link]</a>{% endif %}</li>{% endif %}{% endfor %}
+</ul>
+
+### International Conferences without Proceedings
+
+<ul class="cv-pubs">{% for post in site.publications reversed %}{% if post.category == "International Conferences without Proceedings" %}
+  <li>{{ post.citation }}{% if post.paperurl %} <a href="{{ post.paperurl }}" target="_blank">[link]</a>{% endif %}</li>{% endif %}{% endfor %}
+</ul>
+
+### National Conferences with Proceedings
+
+<ul class="cv-pubs">{% for post in site.publications reversed %}{% if post.category == "National Conferences" %}
+  <li>{{ post.citation }}{% if post.paperurl %} <a href="{{ post.paperurl }}" target="_blank">[link]</a>{% endif %}</li>{% endif %}{% endfor %}
+</ul>
+
+## Teaching
+
+- **2026-2027** - **Machine Learning**, M2 Physics, ENS Lyon. Jointly responsible for the course with Pierre Borgnat; lectures on deep generative models.
+- **2022-2024** - **EILCO** (École d'Ingénieurs du Littoral Côte d'Opale): research presentation, computer science, PIC and bibliography projects.
+- **2022-2024** - **IUT ULCO**: Computer Science, Algorithms and Arduino.
+- **2018-2021** - **Latakia University**: Digital Communications, Information Theory, Computer Architecture.
+
+Details and lecture slides are on the [Teaching]({{ '/teaching/' | relative_url }}) page.
+
+## Supervision
+
+- **2026** - Jhonatan Ancco Cerda, M2 internship on generative models for multivariate multifractal textures, co-supervised with Patrice Abry and Stéphane Roux.
+- **2024** - A. El Hyani, M.Sc. internship on accelerating joint demosaicing and unmixing for snapshot multispectral images, co-supervised with Matthieu Puigt, G. Caron and Gilles Roussel.
+- **2022-2024** - Four research-oriented engineering student projects (ING2 and ING3) at EILCO, co-supervised with Matthieu Puigt.
+
+Details are on the [Advising]({{ '/advising/' | relative_url }}) page.
+
+## Talks
+
+- **November 2026** - GdR IASIS scientific day *Geometry and time-series processing*, ENS Paris-Saclay, Gif-sur-Yvette, France.
+- **October 2026** - ANAIS network meeting, Bordeaux, France.
+- **May 2025** - Seminar at the LS2N laboratory, Nantes, France.
+- Conference presentations at EUSIPCO 2025, GRETSI 2025, GRETSI 2023, ICASSP 2023, WHISPERS 2022 and GRETSI 2022.
+
+The full list is on the [Talks]({{ '/talks/' | relative_url }}) page.
 
 </div>
